@@ -8,3 +8,5 @@ void iniciarMotor(int pinMotor){
 void prenderMotor(int pinMotor){
     digitalWrite(pinMotor, HIGH);
 }
+
+bool seEnciendeMotor();

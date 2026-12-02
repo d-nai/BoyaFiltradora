@@ -5,4 +5,6 @@ void iniciarMotor(int pinMotor);
 
 void prenderMotor(int pinMotor);
 
+bool seEnciendeMotor();
+
 #endif

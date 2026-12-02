@@ -1,11 +1,15 @@
 #ifndef SENSORES_H
 #define SENSORES_H
 
-void iniciarDS18B20(int sensorPin);
+#include "../boya.h"
+
+void iniciarDS18B20();
 void iniciarGPS();
 
-void leerDS18B20();
-void leerGPS();
+void leerDS18B20(float *temperatura);
+Boya leerGPS(Boya boya);
+
+bool seLeenDatos();
 
 
 #endif

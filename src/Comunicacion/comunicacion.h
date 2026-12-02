@@ -6,4 +6,6 @@ void iniciarLORA();
 void enviarDatos();
 void recibirDatos();
 
+bool seEnvianDatos();
+
 #endif
